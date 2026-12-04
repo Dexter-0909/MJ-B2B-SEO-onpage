@@ -1,0 +1,4 @@
+interface:
+  display_name: "MJ-B2B-SEO-OnPage"
+  short_description: "承接外贸 B2B 关键词与采购证据，优化单页或整站的标题、层级和正文"
+  default_prompt: "使用 $mj-b2b-seo-onpage，结合词库、可比 B2B 同行和已确认的页面规划检查我指定的 URL，交付可替换的标题和正文，已有充分答案时说明保留理由。"
